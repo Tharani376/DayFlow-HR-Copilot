@@ -1,134 +1,385 @@
-# 💊 ChainTrace X
-### Blockchain-Based Pharmaceutical Supply Chain Traceability & Smart Recall Management System
 
-> 🔐 Trust Every Medicine. Trace Every Journey.
+# 🚀 Dayflow HRMS | Smart Human Resource Management System
 
-ChainTrace X is a blockchain-powered pharmaceutical supply chain management platform designed to improve medicine authenticity, transparency, traceability, and recall management. It helps authorized stakeholders track medicine batches from manufacturers to pharmacies while allowing customers to verify product details through QR codes.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python" />
+  <img src="https://img.shields.io/badge/Flask-Backend-black?style=for-the-badge&logo=flask" />
+  <img src="https://img.shields.io/badge/SQLite-Database-blue?style=for-the-badge&logo=sqlite" />
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
+</p>
 
-## 🌍 Problem Statement
-Counterfeit medicines, unauthorized distribution, poor supply-chain visibility, and delayed product recalls create serious public-health risks. Traditional systems often lack transparent, tamper-resistant records of medicine movement.
+<p align="center">
+  <b>✨ Simplifying HR Operations. Empowering People. Transforming Workplaces. ✨</b>
+</p>
 
-## 💡 Our Solution
-ChainTrace X combines blockchain technology, QR-based verification, role-based access control, and supply-chain monitoring to provide a transparent medicine tracking ecosystem.
+---
+
+## 🌟 About The Project
+
+**Dayflow HRMS** is a modern and centralized Human Resource Management System designed to digitalize and simplify everyday HR activities.
+
+From employee management to attendance tracking, task assignment, leave approvals, payroll information, and organizational announcements, Dayflow brings essential HR operations together in one platform.
+
+Built with **Python Flask, SQLite3, HTML5, CSS3, JavaScript, and Jinja2**, Dayflow delivers a user-friendly experience with a modern Glassmorphism-inspired interface.
+
+🎯 **Our Mission:** To reduce manual HR processes, improve workplace productivity, and make employee management smarter and more efficient.
+
+---
 
 ## ✨ Key Features
-- 🔗 Blockchain-based medicine batch registration
-- 🏭 Manufacturer authorization and batch management
-- 📦 Distributor and warehouse custody tracking
-- 🏥 Pharmacy batch verification and inventory tracking
-- 📱 QR-based medicine authenticity verification
-- 🚨 Smart medicine recall management
-- 🌡️ Cold-chain temperature and humidity monitoring (simulator / optional IoT)
-- 📄 Document integrity verification using SHA-256 hashes
-- 📊 Analytics, reports, and audit logs
-- 🔐 Secure authentication and role-based access control
 
-## 👥 User Roles
-1. 🛡️ Super Admin / Regulatory Admin
-2. 🏭 Manufacturer
-3. 🚚 Distributor
-4. 🏢 Warehouse Manager
-5. 🏥 Pharmacy / Retailer
-6. 👤 Customer / Public User
+| Feature | Description |
+|---|---|
+| 👥 Employee Management | Manage employee profiles and department information |
+| 🔐 Authentication | Login, registration, and session management |
+| ⏰ Attendance Tracking | Digital Clock IN and Clock OUT |
+| 📋 Task Management | Create, assign, and track employee tasks |
+| 🏖️ Leave Management | Submit, approve, and reject leave requests |
+| 💰 Payroll Management | Access employee salary information |
+| 📊 Analytics Dashboard | Visualize attendance-related information |
+| 📢 Announcements | Share important organizational updates |
+| 🛡️ Access Control | Restrict access to protected application pages |
 
-## 🔄 How It Works
-1. Manufacturer registers a medicine batch.
-2. A unique QR identity is generated for the batch.
-3. Authorized distributors and warehouses record custody transfers.
-4. Pharmacies receive and verify the medicine batch.
-5. Customers scan the QR code to view registered product details and status.
-6. Admin can recall a batch, and its verification status displays a recall warning.
+---
+
+## 🖥️ Application Modules
+
+### 👥 1. Employee Management
+- Centralized employee information.
+- Department and role management.
+- Employee profile records.
+
+### 🔐 2. Authentication & Security
+- User login and registration.
+- Session-based authentication.
+- Protected application routes.
+- Role-based access control.
+
+### ⏰ 3. Attendance Management
+- Employee Clock IN and Clock OUT.
+- Daily attendance records.
+- Check-in and check-out timestamps.
+- Duplicate clock-in prevention.
+
+### 📋 4. Task Management
+- Create and assign tasks.
+- Set task deadlines.
+- Track task progress.
+- Monitor task completion.
+
+### 🏖️ 5. Leave Management
+- Submit leave applications.
+- Track leave request status.
+- Admin approval and rejection.
+- Maintain leave records.
+
+### 💰 6. Payroll Management
+- Employee salary information.
+- Centralized payroll view.
+- Salary-related records.
+
+### 📊 7. Analytics Dashboard
+- Attendance statistics.
+- Employee attendance information.
+- Interactive chart visualization.
+
+### 📢 8. Announcements
+- Publish organizational notices.
+- Share company updates.
+- Display announcements on the dashboard.
+
+---
 
 ## 🛠️ Technology Stack
 
-| Layer | Technologies |
+| Technology | Purpose |
 |---|---|
-| Frontend | React, Vite, TypeScript, Tailwind CSS |
-| Backend | Node.js, Express.js, TypeScript |
-| Database | MongoDB, Mongoose |
-| Blockchain | Solidity, Hardhat, Ethereum |
-| Web3 | Ethers.js |
-| Security | JWT, bcrypt |
-| QR Verification | QR Code Generation & Scanning |
-| Document Integrity | SHA-256, IPFS (planned/integration-dependent) |
-| Visualization | Recharts, Three.js |
+| 🐍 Python | Backend Programming |
+| ⚡ Flask | Web Application Framework |
+| 🗄️ SQLite3 | Database Management |
+| 🌐 HTML5 | Frontend Structure |
+| 🎨 CSS3 | UI Styling |
+| ✨ JavaScript | Interactive Elements |
+| 🧩 Jinja2 | Dynamic Template Rendering |
+| 📊 Chart.js | Data Visualization |
 
-## 🏗️ Project Structure
+---
+
+## 🏗️ System Architecture
+
+Dayflow HRMS follows a multi-tier architecture.
+
+```text
+          👤 USER
+             |
+             ▼
+    ┌─────────────────────┐
+    │ PRESENTATION LAYER  │
+    │ HTML5 + CSS3 + JS   │
+    │ Jinja2 Templates    │
+    └──────────┬──────────┘
+               |
+               ▼
+    ┌─────────────────────┐
+    │ APPLICATION LAYER   │
+    │ Python + Flask      │
+    │ Authentication      │
+    │ Business Logic      │
+    │ CRUD Operations     │
+    └──────────┬──────────┘
+               |
+               ▼
+    ┌─────────────────────┐
+    │ DATABASE LAYER      │
+    │ SQLite3             │
+    │ Users               │
+    │ Attendance          │
+    │ Tasks               │
+    │ Leaves              │
+    │ Announcements       │
+    └─────────────────────┘
 ```
-ChainTrace-X/
-├── frontend/
-├── backend/
-├── blockchain/
-│   ├── contracts/
-│   ├── scripts/
-│   └── test/
-├── uploads/
-├── docs/
-├── .env.example
-└── README.md
+
+---
+
+## 🔄 Application Workflow
+
+```text
+          🚀 START
+              |
+              ▼
+       🔐 USER LOGIN
+              |
+              ▼
+       ✅ AUTHENTICATION
+              |
+              ▼
+        📊 DASHBOARD
+              |
+       ┌──────┴──────┐
+       ▼             ▼
+   👨‍💼 ADMIN      👨‍💻 EMPLOYEE
+       |             |
+       ▼             ▼
+  Manage Users    Attendance
+  Assign Tasks    View Tasks
+  Approve Leave   Request Leave
+  View Analytics  View Payroll
+       |             |
+       └──────┬──────┘
+              |
+              ▼
+       🗄️ SQLITE DATABASE
+              |
+              ▼
+       📊 UPDATED DATA
 ```
+
+---
+
+## 🗄️ Database Structure
+
+The application uses SQLite3 for storing and managing HR-related information.
+
+### Main Database Tables
+
+| Table | Purpose |
+|---|---|
+| 👤 users | Employee and user details |
+| ⏰ attendance | Daily attendance records |
+| 📋 tasks | Task assignments and status |
+| 🏖️ leaves | Employee leave requests |
+| 📢 announcements | Organizational announcements |
+
+### 🔗 Database Relationships
+
+```text
+                  USERS
+                    |
+       ┌────────────┼────────────┐
+       |            |            |
+       ▼            ▼            ▼
+   ATTENDANCE     TASKS        LEAVES
+       |            |            |
+       └────────────┴────────────┘
+                    |
+                 USERS.ID
+```
+
+---
+
+## 🔒 Security Features
+
+- 🔐 Session-based authentication.
+- 🛡️ Protected routes.
+- 👤 Role-based authorization.
+- 🚫 Duplicate username prevention.
+- ⏰ Duplicate attendance prevention.
+- 🧹 Session cleanup during logout.
+- 🗄️ Database constraints and relationships.
+
+**Production Note:** Secure password hashing, environment-based secret keys, HTTPS, and additional security validation should be configured before production deployment.
+
+---
+
+## 📁 Project Structure
+
+```text
+Dayflow-HRMS/
+│
+├── 📄 app.py
+├── 🗄️ database.db
+├── 📄 README.md
+├── 📦 dayflow.zip
+│
+├── 📄 base.html
+├── 📄 login.html
+├── 📄 dashboard.html
+├── 📄 attendance.html
+├── 📄 leave.html
+└── 📄 payroll.html
+```
+
+---
 
 ## ⚙️ Installation & Setup
 
-### Prerequisites
-- Node.js and npm
-- MongoDB
-- Git
-- A supported browser
+Follow these steps to run Dayflow HRMS locally.
 
-### 1. Clone the Repository
+### 1️⃣ Clone the Repository
+
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd ChainTrace-X
+git clone https://github.com/Suji865/Dayflow-HR-Copilot.git
 ```
 
-### 2. Install Dependencies
-Install dependencies separately inside the frontend, backend, and blockchain folders once their package files are available.
+### 2️⃣ Navigate to the Project Folder
 
-### 3. Configure Environment Variables
-Copy `.env.example` to `.env` and configure the database connection, JWT secret, blockchain RPC URL, and contract settings.
+```bash
+cd Dayflow-HR-Copilot
+```
 
-### 4. Start the Application
-Use the run commands documented in the frontend, backend, and blockchain folders.
+### 3️⃣ Create a Virtual Environment
 
-> ⚠️ Setup commands may change as development progresses. Follow the latest project documentation.
+```bash
+python -m venv venv
+```
 
-## 🔒 Security & Reliability
-- Role-based authorization
-- Password hashing
-- Protected API endpoints
-- Duplicate batch prevention in the smart contract
-- Authorized custody transfers
-- Recall and expiry restrictions
-- Blockchain event records and audit logs
+### 4️⃣ Activate Virtual Environment
 
-## 🎯 Expected Impact
-- 🛡️ Helps customers verify registered medicine batch information.
-- 🔍 Improves supply-chain transparency.
-- 🚨 Supports faster recall communication.
-- 📦 Improves accountability across authorized stakeholders.
-- 🌍 Contributes to safer pharmaceutical distribution.
+**Windows:**
+```bash
+venv\Scripts\activate
+```
 
-## 🧪 Development Status
-🚧 **Currently under development**
+**Linux / macOS:**
+```bash
+source venv/bin/activate
+```
 
-The initial blockchain foundation includes smart-contract rules, deployment scripts, database model definitions, and planned contract tests. The complete backend, frontend, integrations, and end-to-end testing are being developed.
+### 5️⃣ Install Flask
 
-**Note:** Blockchain records provide tamper-resistant transaction history; they do not independently prove that a physical medicine package is genuine. Authenticity depends on trusted registration, secure product identity, and authorized supply-chain participants. Sensor simulation must be distinguished from real IoT readings.
+```bash
+pip install flask
+```
 
-## 🚀 Future Enhancements
-- 📡 Real-time ESP32 sensor integration
-- 🌐 Public blockchain testnet deployment
-- 📲 Mobile application
-- 🔔 Automated recall notifications
-- 📈 Advanced supply-chain analytics
-- 🏛️ Integration with authorized pharmaceutical systems
+### 6️⃣ Run the Application
 
-## 👩‍💻 Academic Project
-Developed as a B.Tech Information Technology project to explore blockchain-based pharmaceutical traceability and product recall management.
+```bash
+python app.py
+```
 
-## ⭐ Support
-If you find this project interesting, give the repository a ⭐ on GitHub!
+### 7️⃣ Open in Browser
+
+```text
+http://127.0.0.1:5000/
+```
+
+🎉 Congratulations! Dayflow HRMS is ready to run locally.
 
 ---
-**💊 ChainTrace X — Trust Every Medicine. Trace Every Journey.**
+
+## 🧪 Testing
+
+The following scenarios can be tested:
+
+- ✅ Valid and invalid login.
+- ✅ User registration.
+- ✅ Duplicate username validation.
+- ✅ Attendance Clock IN and Clock OUT.
+- ✅ Duplicate attendance prevention.
+- ✅ Task creation and assignment.
+- ✅ Leave request submission.
+- ✅ Leave approval and rejection.
+- ✅ Payroll information display.
+- ✅ Protected route validation.
+- ✅ Logout and session cleanup.
+
+---
+
+## 🚀 Future Enhancements
+
+We aim to make Dayflow HRMS more intelligent and powerful with:
+
+- 🤖 AI-powered HR Assistant.
+- 📧 Automated email notifications.
+- 📱 Dedicated mobile application.
+- 📄 Automated payslip generation.
+- 📊 Advanced employee analytics.
+- 📅 Integrated holiday calendar.
+- 🔔 Real-time notifications.
+- ☁️ Cloud database integration.
+- 📈 Employee performance prediction.
+
+---
+
+## 💡 Why Dayflow HRMS?
+
+Traditional HR operations often depend on spreadsheets, paperwork, and disconnected systems.
+
+Dayflow aims to bring these activities together through:
+
+- ⚡ Faster HR operations.
+- 📊 Better data visibility.
+- 👥 Improved employee management.
+- 🔐 Organized access management.
+- ⏰ Simplified attendance tracking.
+- 📋 Structured task management.
+- 🏖️ Transparent leave workflows.
+
+**One Platform. Multiple HR Operations. Smarter Workforce Management.**
+
+---
+
+## 👨‍💻 Project Information
+
+| Category | Details |
+|---|---|
+| Project Name | Dayflow HRMS |
+| Project Type | Human Resource Management System |
+| Repository | Suji865/Dayflow-HR-Copilot |
+| Backend | Python Flask |
+| Database | SQLite3 |
+| Frontend | HTML, CSS, JavaScript |
+| Architecture | Multi-Tier Architecture |
+
+---
+
+## 🌈 Conclusion
+
+Dayflow HRMS is designed to make human resource management simpler, smarter, and more organized.
+
+By integrating essential HR functionalities into one centralized platform, it helps reduce repetitive manual activities and improves the overall employee management experience.
+
+We believe that better HR management starts with better technology.
+
+<p align="center">
+  <b>🚀 DAYFLOW HRMS</b><br>
+  <i>Making Every Workday Flow Better! 💙</i>
+</p>
+
+---
+
+<p align="center">
+  ⭐ If you find this project interesting, don't forget to star the repository!<br>
+  💙 Thank you for visiting Dayflow HRMS!
+</p>
